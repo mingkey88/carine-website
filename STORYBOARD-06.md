@@ -89,6 +89,40 @@ For Carine and her firm's compliance team to approve or replace. Everything else
 Alternatives for the headline, if she prefers: "Let's plan for the moments you'll want to remember." / "A life
 worth remembering takes a little planning."
 
+## Search wording (Draft, not on the page), 1 Dec 2026
+
+Written for search results, link previews and a possible FAQ section. None of it is on the page. Every line
+is Draft until Carine approves it and Financial Alliance clears it (the separate search-wording sheet, and checklist tab 5). Where an
+answer reuses her approved copy, the words are hers and only the arrangement is new.
+
+**Title.** Now: "Carine Zheng | Financial Planner, Singapore".
+Option A (45 characters): "Carine Zheng | Financial Planner in Singapore".
+Option B (46 characters): "Financial Planning in Singapore | Carine Zheng".
+
+**Description.**
+Option A (144 characters): "Financial planning for every stage of life. Carine Zheng is a financial planner in Singapore with Financial Alliance. Start with a conversation."
+Option B (136 characters): "Carine Zheng, financial planner in Singapore with Financial Alliance: protection, growing your wealth, life’s milestones and later life."
+
+**When the link is shared.** Title: "Some of your best memories haven’t happened yet." Line: "Financial planning for every stage of life. Carine Zheng, financial planner in Singapore."
+
+**Questions and answers.** Where: after "What working together looks like", before "Let’s talk", if she
+says yes. Two answers are left blank on purpose because only she and the firm can state them: what a first
+conversation costs and how she is paid, and which providers’ products she can recommend.
+
+| # | Question | Draft answer | Still needed | Words from |
+| --- | --- | --- | --- | --- |
+| 1 | Who is Carine Zheng? | I’m a financial planner in Singapore and a representative of Financial Alliance Pte Ltd, a licensed financial adviser regulated by the Monetary Authority of Singapore. I help people make sense of the changes in their roles, responsibilities and financial priorities, so they can plan with greater clarity for themselves and the people who matter to them. |  | Your approved copy, rearranged |
+| 2 | What can a financial planner help me with? | I help with four areas. Protecting what matters: understanding your insurance, critical illness and income protection needs, including whether your existing coverage still fits your circumstances. Growing your wealth: making sense of investing and long-term wealth accumulation without unnecessary complexity. Planning around life’s milestones: preparing financially for marriage, a home, children and other major changes in responsibility. Planning for later life: building towards financial independence, retirement and the future you want. |  | Your approved copy, rearranged |
+| 3 | What happens when I first get in touch? | We start with a conversation, not a sales pitch. We talk about what you already have, what you’re concerned about and what you’re working towards. From there, I’ll help you make sense of your options and decide what works for you. | To add: how long a first conversation usually takes, and whether it is in person, by video call or either. | Your approved copy, plus new words (Draft) |
+| 4 | Is there a charge for the first conversation, and how are you paid? | (blank: hers to write) | People often want to know this before they get in touch. Two plain sentences are enough: whether the first conversation costs anything, and how you are paid. Please write it with your firm. | Yours to write |
+| 5 | Which companies’ products can you recommend? | (blank: hers to write) | MoneySense, the government’s money guide, tells people to ask any adviser whether they are limited to certain product providers. One sentence on how this works at Financial Alliance would answer it. Please write it with your firm. | Yours to write |
+| 6 | How do I check that you are authorised to give financial advice? | Anyone allowed to give financial advice in Singapore has a representative number issued by the Monetary Authority of Singapore (MAS). Mine is ZKC300055466, with Financial Alliance Pte Ltd. You can look it up in the register of representatives on the MAS website. | We will link the words “register of representatives” to the MAS page. | New, written by Achates360 (Draft) |
+| 7 | Do I need to be at a particular stage of life to start? | No. Financial planning is for every stage of life. As life changes, so do the roles and responsibilities we carry, and with them can come different financial priorities: a first home, getting married, starting a family, caring for parents, retiring well. | To confirm: is there any minimum, such as income or an amount to invest, before you take someone on? If there is, the answer should say so. | Your approved copy, plus new words (Draft) |
+| 8 | I already have insurance and some investments. Is it still worth talking? | Yes. Part of what I do is help you understand what you already have, including whether your existing coverage still fits your circumstances. Your circumstances change and your priorities change, and a financial plan should be reviewed as they do. |  | Your approved copy, rearranged |
+| 9 | How often should a financial plan be reviewed? | Whenever your circumstances or priorities change: for example marriage, a new home, a child or a change in income. | To add: whether you also arrange a regular review with the people you work with, such as once a year. | Your approved copy, plus new words (Draft) |
+| 10 | What should I have ready before we talk? | Nothing formal. It helps to have a rough picture of what you already have, such as policies, savings, investments and loans, and to think about what concerns you and what you are working towards. |  | New, written by Achates360 (Draft) |
+| 11 | How do I contact you? | The quickest way is WhatsApp. Tell me where you are today and what you’re working towards, and we can start with a conversation and take it from there. You can also email carinezheng@fapl.sg or call the office on +65 6222 1889. |  | Your approved copy, plus new words (Draft) |
+
 ## Compliance notes
 
 - **Illustrations, not client stories.** No client photos, names, stories or testimonials. The only people shown
