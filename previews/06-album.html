@@ -6,6 +6,35 @@
 <title>Carine Zheng | Financial Planner, Singapore</title>
 <meta name="description" content="Design preview 06 · Album, the site told as an album of memories still to be made. Mock-up for Carine Zheng.">
 <meta name="robots" content="noindex, nofollow">
+<!-- Facts about Carine in a form search engines and AI assistants can read (schema.org "Person").
+     Every value repeats something already printed on this page: change one, change the other.
+     To add at launch, once the address is known: "url", "@id" and "image" (full address of the portrait).
+     To add only after Carine and her firm approve the wording: "description", "knowsAbout", "areaServed". -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Carine Zheng",
+  "alternateName": "Zheng Kaixin Carine",
+  "jobTitle": "Financial Planner",
+  "worksFor": { "@type": "Organization", "name": "Financial Alliance Pte Ltd" },
+  "identifier": { "@type": "PropertyValue", "name": "Representative No.", "value": "ZKC300055466" },
+  "email": "carinezheng@fapl.sg",
+  "workLocation": {
+    "@type": "Place",
+    "telephone": "+6562221889",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "150 Beach Road, #12-01/08, Gateway West",
+      "addressLocality": "Singapore",
+      "postalCode": "189720",
+      "addressCountry": "SG"
+    }
+  },
+  "contactPoint": { "@type": "ContactPoint", "contactType": "enquiries", "url": "https://wa.me/6583893356" },
+  "sameAs": ["https://www.linkedin.com/in/carinezheng/"]
+}
+</script>
 <script>
   // Motion is opt-in: only with a script running and no request for reduced motion.
   // Without it, every section renders as a finished, still layout.
@@ -660,7 +689,7 @@ address { font-style: normal; }
         <h1 class="h1 split">Some of your best memories <em>haven’t happened yet.</em></h1>
         <p class="hero__sub">Financial planning for every stage of life.</p>
         <div class="hero__actions">
-          <a class="btn btn--wa" href="https://wa.me/6583893356" rel="noopener" target="_blank"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat with me on WhatsApp<span class="vh"> (opens in a new tab)</span></a>
+          <a class="btn btn--wa" href="https://wa.me/6583893356" rel="noopener" target="_blank" data-place="cover"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chat with me on WhatsApp<span class="vh"> (opens in a new tab)</span></a>
           <a class="note hero__hint" href="#pages">or turn the page ↓</a>
         </div>
       </div>
@@ -936,8 +965,8 @@ address { font-style: normal; }
         </form>
         <dl class="card details">
           <img loading="lazy" decoding="async" class="tape" src="kit/wc/tape-gold.webp" alt="" width="280" height="78">
-          <div><dt>Email</dt><dd><a href="mailto:carinezheng@fapl.sg">carinezheng@fapl.sg</a></dd></div>
-          <div><dt>Office</dt><dd><a href="tel:+6562221889">+65 6222 1889</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:carinezheng@fapl.sg" data-place="contact_card">carinezheng@fapl.sg</a></dd></div>
+          <div><dt>Office</dt><dd><a href="tel:+6562221889" data-place="contact_card">+65 6222 1889</a></dd></div>
           <div><dt>Address</dt><dd><address>150 Beach Road, #12-01/08<br>Gateway West, Singapore 189720</address></dd></div>
         </dl>
       </div>
@@ -966,7 +995,7 @@ address { font-style: normal; }
   </div>
 </footer>
 
-<a class="fab" href="https://wa.me/6583893356" rel="noopener" target="_blank" title="Chat with me on WhatsApp">
+<a class="fab" href="https://wa.me/6583893356" rel="noopener" target="_blank" title="Chat with me on WhatsApp" data-place="floating_button">
   <svg aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>
   <span class="vh">Chat with me on WhatsApp (opens in a new tab)</span>
 </a>
@@ -1352,6 +1381,47 @@ address { font-style: normal; }
   addEventListener('load', relayout);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(relayout);
   relayout();
+})();
+</script>
+<script>
+/* Counting the taps that matter (Google Analytics 4). SWITCHED OFF.
+   While GA_ID is empty, nothing is loaded from Google and nothing is sent anywhere.
+   To switch on: put the property's Measurement ID (it looks like G-XXXXXXXXXX) between the quotes.
+   What is sent per tap: the event name "contact_click", how (whatsapp, email or phone) and where on the page.
+   Never sent: the pages a visitor ticks, their note, or anything they type.
+   To see what would be sent without switching on, open the page with ?track=debug and watch the browser console. */
+(function () {
+  var GA_ID = '';
+  var debug = /[?&]track=debug(&|$)/.test(location.search);
+
+  if (GA_ID) {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', GA_ID);
+    var s = document.createElement('script');
+    s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_ID);
+    document.head.appendChild(s);
+  }
+
+  function contact(method, placement) {
+    var data = { method: method, placement: placement };
+    if (debug && window.console) console.log('[track] contact_click ' + JSON.stringify(data));
+    if (GA_ID) gtag('event', 'contact_click', data);
+  }
+
+  // One listener for the whole page: it looks at what was tapped and reports only contact links.
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href');
+    var method = href.indexOf('https://wa.me/') === 0 ? 'whatsapp' : href.indexOf('mailto:') === 0 ? 'email' : href.indexOf('tel:') === 0 ? 'phone' : '';
+    if (method) contact(method, a.getAttribute('data-place') || 'page');
+  });
+
+  // "Send my first page to Carine" is a form, not a link, so it reports when it is sent.
+  var form = document.getElementById('toy');
+  if (form) form.addEventListener('submit', function () { contact('whatsapp', 'first_page_form'); });
 })();
 </script>
 </body>

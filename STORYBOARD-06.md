@@ -154,6 +154,50 @@ page as the default). New parts: photo corners (`.cornered`, one pseudo-element)
   only follows the pointer once the sheet is upright. With reduced motion or no JavaScript only the painting is
   shown, and the plan and model are not downloaded.
 
+## Counting and search (built, switched off), 1 Dec 2026
+
+Two things were added that a visitor cannot see. Neither changes a word, a picture or a link.
+
+**Counting taps (Google Analytics 4).** A short script at the very end of the page. It is off: while `GA_ID` is
+empty, nothing is loaded from Google and nothing is sent. To switch it on, paste the property's Measurement ID
+(`G-…`) between the quotes.
+
+| Tap | Event | `method` | `placement` |
+| --- | --- | --- | --- |
+| "Chat with me on WhatsApp" on the cover | `contact_click` | `whatsapp` | `cover` |
+| The round WhatsApp button that follows the page | `contact_click` | `whatsapp` | `floating_button` |
+| "Send my first page to Carine" | `contact_click` | `whatsapp` | `first_page_form` |
+| The email address | `contact_click` | `email` | `contact_card` |
+| The office number | `contact_click` | `phone` | `contact_card` |
+
+Never sent: the pages a visitor ticks, their note, or anything typed. The line under the form says "Nothing is
+saved on this page", and that stays true. To see what would be sent without switching on, open the page with
+`?track=debug` on the end of the address and watch the browser console.
+
+When the property is made in Google Analytics: mark `contact_click` as the key event; in the web stream's
+"Enhanced measurement", turn off "Outbound clicks" and "Form interactions" so the same tap is not counted twice;
+create it under an Achates360 or Carine Google account. A tap is not an enquiry: it counts the WhatsApp window
+opening, not a message being sent.
+
+Before it is switched on (checklist tab 5 and tab 6): the privacy notice, and whether the firm wants a consent
+banner. If it does, the script must wait for consent before loading; that is not built.
+
+**Facts about Carine for search engines and AI assistants.** A schema.org `Person` block in the page's head. It
+holds only what the page already prints: her name and legal name, "Financial Planner", Financial Alliance Pte Ltd,
+the representative number, email, office phone and address, the WhatsApp link and LinkedIn. Change one, change
+the other. To add at launch: `url`, `@id`, `image`. To add only after Carine and the firm approve the wording:
+`description`, `knowsAbout`, `areaServed`.
+
+Not touched, on purpose: the page title, the description (still the mock-up text), and "hidden from search
+engines". Those wait for her wording and the real address.
+
+Tested in headless Chromium (`trk6.js`, 34 checks, all pass): switched off, no request to Google and nothing set
+up; in debug view, the five taps report with the labels above and nothing typed appears; with a made-up ID, the
+loader is asked for and five events with only `method` and `placement` are queued; every value in the facts block
+is found on the page; the still page is pixel-identical to the previous version at 1280 × 800 and 390 × 844; with
+JavaScript off the form still opens WhatsApp. Not tested: a real Analytics property receiving the events. The
+page file grew 3.5 KB (1.4 KB compressed).
+
 ## Tested, and not
 
 Tested on 23 Nov 2026 in headless Chromium against a local copy:
