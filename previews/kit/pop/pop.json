@@ -1,0 +1,90 @@
+{
+ "frames": 197,
+ "box": [
+  300,
+  14,
+  1590,
+  908
+ ],
+ "aspect": 1.443,
+ "width": {
+  "l": 1200,
+  "s": 720
+ },
+ "height": {
+  "l": 832,
+  "s": 498
+ },
+ "background": "#f4e8d4",
+ "marks": [
+  [
+   "hold",
+   0,
+   2
+  ],
+  [
+   "move",
+   3,
+   38
+  ],
+  [
+   "hold",
+   39,
+   41
+  ],
+  [
+   "move",
+   42,
+   77
+  ],
+  [
+   "hold",
+   78,
+   80
+  ],
+  [
+   "move",
+   81,
+   115
+  ],
+  [
+   "hold",
+   116,
+   118
+  ],
+  [
+   "move",
+   119,
+   153
+  ],
+  [
+   "hold",
+   154,
+   156
+  ],
+  [
+   "move",
+   157,
+   193
+  ],
+  [
+   "hold",
+   194,
+   196
+  ]
+ ],
+ "stills": [
+  "still-0.webp",
+  "still-1.webp",
+  "still-2.webp",
+  "still-3.webp",
+  "still-4.webp",
+  "still-5.webp"
+ ],
+ "bytes": {
+  "l": 1915590,
+  "s": 869504
+ },
+ "source": "15-popup-book.mp4",
+ "fps": 24
+}

@@ -268,3 +268,27 @@ allows; otherwise drop it in Google Drive and tell me the file name, or commit e
    until Carine's real ones arrive.
 5. Frame-by-frame scroll check at laptop and phone size, then screenshots to you before anything is
    pushed.
+
+## Pop-up book for design 08 (Dreamina Motion Studio, 2 Dec 2026)
+
+Tool: dreamina.capcut.com, Motion Studio, template "Pop-Up Storybook", model Dreamina Motion Lite, 16:9, 30 s.
+One render, 104 credits (estimate shown before starting: about 61). Original: `gen/15-popup-book.mp4`.
+
+Prompt, as sent:
+
+> Open the "deep navy cloth" cover of "the pages still to fill". Inside are five spreads on cream paper, each a
+> watercolour-painted paper pop-up scene. The first spread shows "a small house with a front door and a ring of
+> keys hanging from a paper signpost". On the next, show "a flower arch with two simple paper figures holding
+> hands, seen from behind". Then "a toddler taking first steps across a rug towards a pair of tiny shoes". Then
+> "a graduate in cap and gown, seen from behind, tossing a cap in the air under paper bunting". End with "two
+> grey-haired figures seen from behind on a bench under a big tree, with a teapot beside them, in late afternoon
+> light" and hold on it. As each page turns, fold the paper scene down and let the next one rise. One continuous
+> shot with a fixed camera; keep the whole book centred and fully in frame. Plain flat warm cream background,
+> colour #f4ead6, with a soft shadow under the book. Palette: cream paper, navy, soft peach, sage green, sky blue
+> and touches of gold. Every figure is a simple paper cut-out with no facial features. No title on screen, no
+> captions and no text anywhere except the title on the cover. No narration and no music. No money, coins,
+> charts, logos or documents.
+
+What came back against the brief: cover title correct; five scenes in order; blank faces; no text, money or
+charts; fixed camera; flat cream background (#f4e8d4). Missed: the art is flat cut-out, not watercolour; the
+wedding couple faces the viewer.
