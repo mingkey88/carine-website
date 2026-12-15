@@ -70,6 +70,7 @@ without it turning up in a search for her name.
 | `ASSETS-TODO.md` | What images are missing and how to drop them in. |
 | `previews/` | Design directions for Carine to choose from: three after the SaleUnion, Fernvale and Astrixo templates, a simpler hand-painted watercolour one, and that same look told as a scroll story (05). 01 to 04 are standalone files; 05 uses `previews/kit/`, and its artwork sources are in `previews/art/`. Delete once a direction is picked. |
 | `STORYBOARD.md` | What design 05 takes from oryzo.ai, its beat sheet, and the new wording that needs sign-off. |
+| `STORYBOARD-09.md` | Design 09, "Start with a question": a new direction built as a marketing page rather than a scroll story. Its idea, its draft wording, and what only Carine can write. Its fonts and portrait are in `previews/kit/q/`. |
 
 ## Notes
 
